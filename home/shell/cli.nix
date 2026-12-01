@@ -3,7 +3,7 @@
 {
   home.packages = with pkgs; [
     wl-clipboard
-    rg
+    ripgrep
     fzf
     bat
     htop
