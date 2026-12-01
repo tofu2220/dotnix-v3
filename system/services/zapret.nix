@@ -4,7 +4,7 @@
 {
   services.zapret = {
     enable = true;
-    package = pkgs.unstable.zapret;
+    package = pkgs.zapret;
 
     params = [
       "--dpi-desync=fake,disorder2"

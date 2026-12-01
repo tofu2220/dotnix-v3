@@ -4,7 +4,7 @@
   imports = [
     ./boot.nix
     ./locale.nix
-    # ./networking.nix # noctalia
+    ./networking.nix
     ./nix-settings.nix
   ];
 }

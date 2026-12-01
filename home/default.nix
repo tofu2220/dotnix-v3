@@ -2,11 +2,14 @@
 
 {
   imports = [
+    ./editors
+    ./niri
+    ./development
+    ./fcitx5.nix
+    ./firefox.nix
     ./alacritty.nix
     ./appearance.nix
-    ./editors
-    ./development
-    ./firefox.nix
+    ./mpv.nix
   ];
 
   xdg.userDirs = {

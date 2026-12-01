@@ -2,7 +2,7 @@
 
 {
   imports = [
-    # ./bluetooth.nix # noctalia
+    ./bluetooth.nix
     ./graphics.nix
   ];
 }
