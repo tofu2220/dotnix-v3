@@ -1,0 +1,5 @@
+{
+  programs.niri.settings.layout.default-column-width = {
+    proportion = 0.5;
+  };
+}

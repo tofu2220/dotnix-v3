@@ -20,7 +20,7 @@
         };
       };
 
-      agent_ui_font_family = "DejaVu Sans";
+      agent_ui_font_family = "Noto Sans";
 
       terminal = {
         font_family = "JetBrainsMono Nerd Font";

@@ -66,7 +66,7 @@
         scale = 0.94;
         font_scale = 1.0;
         font_weight = 600;
-        font_family = "Inter";
+        font_family = "Noto Sans";
         capsule = false;
         hover_highlight = false;
 
@@ -242,6 +242,5 @@
 
   home.packages = [
     pkgs.libnotify
-    pkgs.inter
   ];
 }

@@ -24,11 +24,4 @@
       name = "Colloid";
     };
   };
-
-  fonts.fontconfig.enable = true;
-
-  home.packages = with pkgs; [
-    noto-fonts-color-emoji
-    nerd-fonts.jetbrains-mono
-  ];
 }

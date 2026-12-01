@@ -21,13 +21,13 @@
       action.spawn = [ "noctalia" "msg" "panel-toggle" "launcher" ];
     };
 
-    # Lock screen
+    # Lock screen (use noctalia instead of swaylock)
     "Super+Alt+L" = {
       hotkey-overlay.title = "Lock the Screen: Noctalia";
       action.spawn = [ "noctalia" "msg" "session" "lock" ];
     };
 
-    # Screen reader
+    # Screen reader (I don't decide to use)
     # "Super+Alt+S" = {
     #   allow-when-locked = true;
     #   hotkey-overlay.hidden = true;

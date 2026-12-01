@@ -4,9 +4,11 @@
   imports = [
     ./editors
     ./niri
+    ./shell
     ./development
     ./fcitx5.nix
     ./firefox.nix
+    ./fonts.nix
     ./alacritty.nix
     ./appearance.nix
     ./mpv.nix
