@@ -11,8 +11,6 @@
   };
 
   environment.systemPackages = with pkgs; [
-    pavucontrol # PulseAudio volume control
-    playerctl # Media player control
-    pulseaudio # For pactl command
+    pavucontrol
   ];
 }

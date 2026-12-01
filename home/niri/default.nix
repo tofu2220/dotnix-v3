@@ -3,7 +3,7 @@
 {
   imports = [
     ./autostart.nix
-    ./home.nix
+    ./keybinds.nix
     ./nautilus.nix
     ./noctalia.nix
   ];
