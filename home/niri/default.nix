@@ -7,7 +7,6 @@
     ./input.nix
     ./layout.nix
     ./nautilus.nix
-    ../noctalia
   ];
 
   home.packages = with pkgs; [

@@ -4,6 +4,7 @@
   imports = [
     ./editors
     ./niri
+    ./noctalia
     ./shell
     ./development
     ./fcitx5.nix
