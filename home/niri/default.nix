@@ -2,7 +2,9 @@
 
 {
   imports = [
+    ./autostart.nix
     ./home.nix
+    ./nautilus.nix
     ./noctalia.nix
   ];
 
