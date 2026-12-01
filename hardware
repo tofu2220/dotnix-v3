@@ -1,31 +1,37 @@
 #!/usr/bin/env bash
-set -eu
+set -euo pipefail
 
-if [ "$#" -ne 1 ] || [[ ! "$1" =~ ^[a-zA-Z0-9_-]+$ ]]; then
-  echo "Usage: $0 <hostname>" >&2
-  exit 1
+if [[ $# -ne 1 ]]; then
+  echo "Usage: $0 <host>" >&2
+  exit 64
 fi
 
-root=$(cd "$(dirname "$0")" && pwd)
-host_dir="$root/hosts/$1"
+host="$1"
+
+if [[ ! "$host" =~ ^[a-zA-Z0-9_-]+$ ]]; then
+  echo "Invalid host name: $host" >&2
+  exit 64
+fi
+
+host_dir="hosts/$host"
 output="$host_dir/hardware-configuration.nix"
 
-if [ ! -d "$host_dir" ]; then
+if [[ ! -d "$host_dir" ]]; then
   echo "Host directory does not exist: $host_dir" >&2
   exit 1
 fi
 
-if [ -e "$output" ]; then
-  read -r -p "$output already exists. Overwrite? [y/N] " answer || exit 1
-  case "$answer" in
-    y|Y|yes|YES) ;;
-    *) echo "Cancelled."; exit 1 ;;
-  esac
+if ! command -v nixos-generate-config >/dev/null; then
+  echo "nixos-generate-config is unavailable; run this on NixOS." >&2
+  exit 1
 fi
 
-tmp=$(mktemp "$host_dir/.hardware-configuration.XXXXXX")
-trap 'rm -f "$tmp"' EXIT
-nixos-generate-config --show-hardware-config > "$tmp"
-chmod 644 "$tmp"
-mv -f "$tmp" "$output"
-echo "Generated $output"
+temporary_file="$(mktemp "$host_dir/.hardware-configuration.nix.XXXXXX")"
+trap 'rm -f "$temporary_file"' EXIT
+
+sudo nixos-generate-config --show-hardware-config > "$temporary_file"
+mv "$temporary_file" "$output"
+
+trap - EXIT
+echo "Updated $output"
+echo "Review it with: git diff -- $output"
