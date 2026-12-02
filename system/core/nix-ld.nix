@@ -6,11 +6,11 @@
 
     libraries = with pkgs; [
       libGL
-      xorg.libX11
-      xorg.libXext
-      xorg.libXcursor
-      xorg.libXi
-      xorg.libXrandr
+      libX11
+      libXext
+      libXcursor
+      libXi
+      libXrandr
     ];
   };
 }
