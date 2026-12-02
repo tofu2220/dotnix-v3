@@ -1,10 +1,17 @@
-# modules/gaming/steam.nix
-{ ... }:
+# system/gaming/steam.nix
+{ pkgs, ... }:
 
 {
   programs.steam = {
     enable = true;
     extest.enable = true;
-    protontricks.enable = true;
+
+    extraCompatPackages = [
+      pkgs.proton-ge-bin
+    ];
+
+    extraPackages = [
+      pkgs.gamescope
+    ];
   };
 }
