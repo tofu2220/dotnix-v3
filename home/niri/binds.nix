@@ -255,8 +255,18 @@
       action.toggle-keyboard-shortcuts-inhibit = [];
     };
 
-    "Mod+Shift+E".action.quit = [];
-    "Ctrl+Alt+Delete".action.quit = [];
+    "Mod+Shift+E" = {
+      repeat = false;
+      hotkey-overlay.title = "Open Noctalia session menu";
+      action.spawn = [ "noctalia" "msg" "panel-toggle" "session" ];
+    };
+
+    "Ctrl+Alt+Delete" = {
+      repeat = false;
+      hotkey-overlay.title = "Open Noctalia session menu";
+      action.spawn = [ "noctalia" "msg" "panel-toggle" "session" ];
+    };
+
     "Mod+Shift+P".action.power-off-monitors = [];
   };
 }
