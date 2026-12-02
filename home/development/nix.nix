@@ -4,7 +4,7 @@
 {
   home.packages = with pkgs; [
     # Nix Language Server
-    nil
+    nixd
 
     # Formatter
     nixfmt
