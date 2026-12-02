@@ -27,7 +27,7 @@
       action.spawn = [ "noctalia" "msg" "session" "lock" ];
     };
 
-    # Screen reader (I don't decide to use)
+    # Screen reader (I don't decide to use so I comment it)
     # "Super+Alt+S" = {
     #   allow-when-locked = true;
     #   hotkey-overlay.hidden = true;

@@ -15,7 +15,6 @@
     file:///home/tofu/Downloads Downloads
     file:///home/tofu/Music Music
     file:///home/tofu/Pictures Pictures
-    file:///home/tofu/Projects Projects
     file:///home/tofu/Public Public
     file:///home/tofu/Templates Templates
     file:///home/tofu/Videos Videos
