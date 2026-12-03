@@ -12,13 +12,13 @@
       auto-optimise-store = true;
 
       # Binary cache configuration
-      # extra-substituters = [
-      #   "https://nix-community.cachix.org"
-      # ];
+      extra-substituters = [
+        "https://nix-community.cachix.org"
+      ];
 
-      # extra-trusted-public-keys = [
-      #   "nix-community.cachix.org-1:mB9FSh9qf2dCimDSUo8Zy7bkq5CX+/rkCWyvRCYg3Fs="
-      # ];
+      extra-trusted-public-keys = [
+        "nix-community.cachix.org-1:mB9FSh9qf2dCimDSUo8Zy7bkq5CX+/rkCWyvRCYg3Fs="
+      ];
     };
 
     gc = {
