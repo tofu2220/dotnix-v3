@@ -9,5 +9,6 @@
     htop
     jq
     eza
+    microfetch
   ];
 }
