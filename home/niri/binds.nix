@@ -227,8 +227,7 @@
     "Mod+Shift+R".action.switch-preset-column-width-back = [];
     "Mod+Ctrl+Shift+R".action.switch-preset-window-height = [];
     "Mod+Ctrl+R".action.reset-window-height = [];
-    # "Mod+F".action.maximize-column = []; # Default
-    "Mod+F".action.set-column-width = "95%";
+    "Mod+F".action.maximize-column = [];
     "Mod+Shift+F".action.fullscreen-window = [];
     "Mod+M".action.maximize-window-to-edges = [];
     "Mod+Ctrl+F".action.expand-column-to-available-width = [];
