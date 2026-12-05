@@ -10,5 +10,6 @@
     jq
     eza
     microfetch
+    lm_sensors
   ];
 }
