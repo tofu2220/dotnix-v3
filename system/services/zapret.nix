@@ -1,15 +1,20 @@
-{ pkgs, ... }:
-
-# Change to zapret2 when I switch to nixos 26.11
 {
-  services.zapret = {
+  services.zapret2 = {
     enable = true;
-    package = pkgs.zapret;
 
-    params = [
-      "--dpi-desync=fake,disorder2"
-      "--dpi-desync-ttl=1"
-      "--dpi-desync-autottl=2"
-    ];
+    profiles = {
+      http.parameters = [
+        "--filter-tcp=80"
+        "--payload=http_req"
+        "--lua-desync=http_methodeol"
+      ];
+
+      https.parameters = [
+        "--filter-tcp=443"
+        "--payload=tls_client_hello"
+        "--lua-desync=fake:blob=fake_default_tls:tcp_ts=-1000:repeats=1"
+        "--lua-desync=fakedsplit:pos=1,midsld:tcp_ts=-1000"
+      ];
+    };
   };
 }
