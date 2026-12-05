@@ -5,7 +5,7 @@
   programs.alacritty = {
     enable = true;
     settings = {
-      window.opacity = 0.95;
+      window.decorations = "None";
       font = {
         size = 11;
         normal.family = "JetBrainsMono Nerd Font";
