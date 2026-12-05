@@ -22,5 +22,5 @@
 
   home.username = "tofu";
   home.homeDirectory = "/home/tofu";
-  home.stateVersion = "26.05";
+  home.stateVersion = "26.11";
 }
