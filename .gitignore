@@ -1,0 +1,16 @@
+# Nix build output symlinks
+/result
+/result-*
+
+# Local direnv cache
+/.direnv/
+
+# Editor swap and backup files
+*.swp
+*.swo
+*~
+
+# Local environment files; keep the example tracked
+.env
+.env.*
+!.env.example
