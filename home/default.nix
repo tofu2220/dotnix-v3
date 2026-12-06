@@ -3,7 +3,6 @@
 {
   imports = [
     ./editors
-    ./emulators
     ./niri
     ./noctalia
     ./shell
