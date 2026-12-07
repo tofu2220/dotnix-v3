@@ -15,7 +15,7 @@
     serviceConfig = {
       Type = "oneshot";
       RemainAfterExit = true;
-      ExecStart = "${pkgs.alsa-utils}/bin/alsactl init";
+      ExecStart = "${pkgs.alsa-utils}/bin/alsactl init Generic_1";
     };
   };
 }
