@@ -14,4 +14,6 @@
       pkgs.gamescope
     ];
   };
+
+  programs.gamemode.enable = true;
 }
