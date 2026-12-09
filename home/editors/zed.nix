@@ -1,8 +1,9 @@
-{ pkgs, ... }:
+{ pkgs, lib, ... }:
 
 {
   programs.zed-editor = {
     enable = true;
+    extensions = [ "csharp" ];
 
     mutableUserSettings = true;
 
@@ -22,6 +23,14 @@
 
       lsp."package-version-server".binary.path =
         "${pkgs.package-version-server}/bin/package-version-server";
+
+      lsp.roslyn.binary = {
+        path = lib.getExe pkgs.roslyn-ls;
+        arguments = [
+          "--stdio"
+          "--autoLoadProjects"
+        ];
+      };
 
       agent_ui_font_family = "Noto Sans";
 
