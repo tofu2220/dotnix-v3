@@ -3,6 +3,7 @@
 {
   environment.systemPackages = with pkgs; [
     nautilus
+    file-roller
     glycin-thumbnailer
     ffmpegthumbnailer
     papers
