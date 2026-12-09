@@ -14,6 +14,7 @@
     ./alacritty.nix
     ./appearance.nix
     ./mpv.nix
+    ./qbittorrent.nix
   ];
 
   xdg.userDirs = {
