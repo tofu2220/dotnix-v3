@@ -1,8 +1,9 @@
-{ ... }:
+{ pkgs, ... }:
 
 {
   programs.firefox = {
     enable = true;
+    nativeMessagingHosts = [ pkgs.ff2mpv ];
 
     profiles.default = {
       settings = {
