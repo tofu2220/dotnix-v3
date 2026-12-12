@@ -6,6 +6,7 @@
     enable = true;
 
     config = {
+      hwdec = "auto-safe";
       mute = "yes";
       keepaspect-window = "no";
       force-window = "immediate";
