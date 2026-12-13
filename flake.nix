@@ -31,7 +31,7 @@
       };
     in {
       nixosConfigurations = {
-        # dell = mkHost "dell"; # placeholder for another machine
+        dell = mkHost "dell";
         t14 = mkHost "t14";
       };
     };
