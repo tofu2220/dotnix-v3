@@ -8,6 +8,6 @@
     ./python.nix
 
     # AI code assistant
-    ./opencode.nix
+    ./codex.nix
   ];
 }

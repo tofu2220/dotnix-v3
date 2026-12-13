@@ -1,7 +1,7 @@
 { ... }:
 
 {
-  programs.opencode = {
+  programs.codex = {
     enable = true;
   };
 }
