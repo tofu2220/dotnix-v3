@@ -13,6 +13,7 @@
       ytdl-format = "best[height<=720]/bestvideo[height<=720]+bestaudio";
       ytdl-raw-options = "write-auto-subs=,sub-langs=en.*";
       slang = "en,eng";
+      sub-pos = 90;
     };
   };
 }
