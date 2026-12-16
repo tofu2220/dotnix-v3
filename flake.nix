@@ -31,7 +31,6 @@
       };
     in {
       nixosConfigurations = {
-        dell = mkHost "dell";
         t14 = mkHost "t14";
       };
     };
