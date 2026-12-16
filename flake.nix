@@ -15,15 +15,12 @@
     };
   };
 
-  outputs = inputs@{ self, nixpkgs, home-manager, ... }:
+  outputs = inputs@{ nixpkgs, home-manager, ... }:
     let
       system = "x86_64-linux";
       mkHost = hostname: nixpkgs.lib.nixosSystem {
         inherit system;
-
-        specialArgs = {
-          inherit inputs;
-        };
+        specialArgs = { inherit inputs; };
         modules = [
           ./hosts/${hostname}
           ./users/tofu.nix
