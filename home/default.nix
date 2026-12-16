@@ -3,7 +3,6 @@
 {
   imports = [
     ./editors
-    ./emulators
     ./niri
     ./noctalia
     ./shell
@@ -11,10 +10,8 @@
     ./fcitx5.nix
     ./firefox.nix
     ./fonts.nix
-    ./alacritty.nix
     ./appearance.nix
     ./mpv.nix
-    ./qbittorrent.nix
   ];
 
   xdg.userDirs = {
