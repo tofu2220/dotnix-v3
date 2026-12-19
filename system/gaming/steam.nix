@@ -4,11 +4,11 @@
 {
   programs.steam = {
     enable = true;
-    extest.enable = true;
+    extest.enable = false;
 
-    extraCompatPackages = [
-      pkgs.proton-ge-bin
-    ];
+    # extraCompatPackages = [
+    #   pkgs.proton-ge-bin
+    # ];
 
     extraPackages = [
       pkgs.gamescope
