@@ -11,5 +11,6 @@
     eza
     microfetch
     lm_sensors
+    tree
   ];
 }
