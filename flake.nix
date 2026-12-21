@@ -9,6 +9,8 @@
       inputs.nixpkgs.follows = "nixpkgs";
     };
 
+    # Home Manager uses niri-flake to generate config.kdl from programs.niri.settings.
+    # The compositor itself comes from nixpkgs (pkgs.niri).
     niri = {
       url = "github:sodiboo/niri-flake";
       inputs.nixpkgs.follows = "nixpkgs";
