@@ -3,10 +3,9 @@
 {
   home.packages = with pkgs; [
     # Compiler
-    gcc
+    clang
 
     # Build tools
-    gnumake
     meson
     ninja
     pkg-config
@@ -15,6 +14,6 @@
     clang-tools
 
     # Debugger
-    gdb
+    lldb
   ];
 }
