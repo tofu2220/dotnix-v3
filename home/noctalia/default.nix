@@ -1,12 +1,6 @@
 { pkgs, lib, ... }:
 
 {
-  imports = [
-    ./appearance.nix
-    ./bar.nix
-    ./session.nix
-  ];
-
   programs.noctalia = {
     enable = true;
     checkConfig = true;

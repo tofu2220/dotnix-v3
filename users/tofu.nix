@@ -27,6 +27,6 @@
       inherit inputs;
     };
 
-    users.tofu = import ../home;
+    users.tofu = inputs.import-tree ../home;
   };
 }

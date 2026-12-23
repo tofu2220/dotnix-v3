@@ -1,19 +1,6 @@
 { ... }:
 
 {
-  imports = [
-    ./editors
-    ./niri
-    ./noctalia
-    ./shell
-    ./development
-    ./fcitx5.nix
-    ./firefox.nix
-    ./fonts.nix
-    ./appearance.nix
-    ./mpv.nix
-  ];
-
   xdg.userDirs = {
     enable = true;
     createDirectories = true;
