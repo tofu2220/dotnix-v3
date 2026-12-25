@@ -8,7 +8,7 @@
     # Build tools
     meson
     ninja
-    pkg-config
+    # use direnv for pkg-config
 
     # Language server & formatter
     clang-tools
